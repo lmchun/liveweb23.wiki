@@ -3,6 +3,23 @@ This week I worked on a restful API to have people add and look for xr experienc
 
 ![](https://lh6.googleusercontent.com/dpClaAdh6DxuxECNBAOe0svUBnn2kqd4G_MYWoLPZZd5B78KlUUm1J5ZT0btrJbAP4s=w2400)
 
+I used the commands:
+-get to get information from the api from a specific path route.
+-write to add information to the api.
+
+You have to use the specific path to make it work. I had it set to 
+
+"/all"
+-for all information
+
+"/search/:var"
+- to search for a specific data point
+
+"/add/var/descr"
+- add a title and include a description
+
+I got stuck trying to make it more complicated with ids for each experience.
+
 ## Proposal: 
 
 I want to create a shared 3d space that shows the position of a user in the same room. 
