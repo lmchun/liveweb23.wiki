@@ -20,7 +20,7 @@ You have to use the specific path to make it work. I had it set to
 
 I got stuck trying to make it more complicated with ids for each experience.
 
-## Proposal: 
+## Proposal 
 
 I want to create a shared 3d space that shows the position of a user in the same room. 
 
