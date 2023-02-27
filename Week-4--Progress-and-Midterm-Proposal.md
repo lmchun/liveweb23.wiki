@@ -44,5 +44,5 @@ Example Screenshot:
 
 ###Resources
 
-[Convert Google Drive to direct link](https://www.labnol.org/embed/google/drive/)
+[Convert Google Drive to direct link](https://www.labnol.org/embed/google/drive/)<br>
 [JSON example data](https://jsonplaceholder.typicode.com/todos)
