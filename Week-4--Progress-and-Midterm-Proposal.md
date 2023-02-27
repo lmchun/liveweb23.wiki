@@ -7,6 +7,8 @@ I used the commands:
 -get to get information from the api from a specific path route.
 -write to add information to the api.
 
+[Express JS](https://expressjs.com/en/guide/routing.html)
+
 You have to use the specific path to make it work. I had it set to 
 
 "/all"
