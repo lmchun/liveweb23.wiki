@@ -45,4 +45,6 @@ Example Screenshot:
 ### Resources
 
 [Convert Google Drive to direct link](https://www.labnol.org/embed/google/drive/)<br>
-[JSON example data](https://jsonplaceholder.typicode.com/todos)
+[JSON example data](https://jsonplaceholder.typicode.com/todos)<br>
+[Cesium](https://cesium.com/platform/cesiumjs/)<br>
+[Aidan's Example](https://github.com/AidanNelson/threejs-webrtc)<br>
