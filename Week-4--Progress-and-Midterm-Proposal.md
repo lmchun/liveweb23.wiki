@@ -45,3 +45,4 @@ Example Screenshot:
 ###Resources
 
 [Convert Google Drive to direct link](https://www.labnol.org/embed/google/drive/)
+[JSON example data](https://jsonplaceholder.typicode.com/todos)
