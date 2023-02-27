@@ -18,7 +18,7 @@ You have to use the specific path to make it work. I had it set to
 "/add/var/descr"
 - add a title and include a description
 
-I got stuck trying to make it more complicated with ids for each experience.
+I got stuck trying to make it more complicated with ids for each experience. I was learning more about how express works to figure it out. I was looking at the star wars api to reference how to write the api [SWAPI](https://swapi.dev/)
 
 ## Proposal 
 
