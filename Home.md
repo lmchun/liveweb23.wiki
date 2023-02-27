@@ -4,7 +4,7 @@
 
 [Main Reference Page](https://itp.nyu.edu/~sve204/liveweb_spring2023/)
 
-[Github Live Web](https://github.com/lmchun/liveweb23)<hr>
+[Live Web Server](https://lc4726.itp.io)<hr>
 
 - [Week 1](https://github.com/lmchun/liveweb23/wiki/Week-1----Intro) 
 - [Week 2](https://github.com/lmchun/liveweb23/wiki/Week-2---Basic-Connection)
