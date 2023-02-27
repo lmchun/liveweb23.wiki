@@ -40,3 +40,8 @@ Example Screenshot:
 ![](https://freight.cargo.site/w/1366/q/94/i/446bf238b1ecf11dbec054f642f24df02690269723b84b15f2890d2503c51812/collective_conscious2_cargo.jpg)
 
 ![](https://freight.cargo.site/t/original/i/064655b0bf4935d2f5893434aa94f60f0e0e175150ccaf3901e7a01a39a99ea0/collective_conscious_cargo.jpg)
+
+
+###Resources
+
+[Convert Google Drive to direct link](https://www.labnol.org/embed/google/drive/)
