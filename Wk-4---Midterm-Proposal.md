@@ -1,0 +1,18 @@
+Proposal: 
+
+I want to create a shared 3d space that shows the position of a user in the same room. 
+
+In the future:
+
+- add geolocation to where the users are
+- overlay real world camera to create back camera AR
+- designed for mobile device
+
+2 Person - Choose your own adventure: 
+
+- save choices with user decisions
+
+Example Screenshot:
+![](https://freight.cargo.site/w/1366/q/94/i/446bf238b1ecf11dbec054f642f24df02690269723b84b15f2890d2503c51812/collective_conscious2_cargo.jpg)
+
+![](https://freight.cargo.site/t/original/i/064655b0bf4935d2f5893434aa94f60f0e0e175150ccaf3901e7a01a39a99ea0/collective_conscious_cargo.jpg)
