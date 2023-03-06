@@ -16,3 +16,4 @@ Debugging/Issues:
 ### Screenshots
 ![Screenshot of aframe scene](https://lh3.googleusercontent.com/AVO3ituPwX18sgJ_3mzBGhGNA71MAHcHmZvyv-OpAO8OPDkf2EoLyAEQ_tVSAOcBCaI=w2400)
 ![Screenshot of aframe scene](https://lh6.googleusercontent.com/MKroWQYhPtj9HuFidR_7byXuRurLwFtS8x44quCpziTCtwK7vqjJF829fYwp85kHf5A=w2400)
+![screenshot of avatar with rooms](https://lh3.googleusercontent.com/FqEB0MIXbC872u67cBM44_E2dIPTvbTpgNdZYiqZeiNl1GEmAuXvgtT6w9uxo78G9sg=w2400)
