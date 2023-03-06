@@ -2,8 +2,12 @@
 
 This week I ambitiously attempted to create a 3d scene to make a choose your own adventure game. I shortly realized that it would be not enough time to create this project. 
 
+Debugging/Issues:
+* Randomly the camera will set itself to the origin and point up
+* Randomly Onclick movement does not work
+  * onclick movement not working with custom objects (objs)
 
-Progress to be displayed soon.
+
 
 ### Libraries Used
 * [A-Frame P5](https://cims.nyu.edu/~kapp/aframep5/)
