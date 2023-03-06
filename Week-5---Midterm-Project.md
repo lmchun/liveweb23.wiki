@@ -7,7 +7,7 @@ Progress to be displayed soon.
 
 ### Libraries Used
 * [A-Frame P5](https://cims.nyu.edu/~kapp/aframep5/)
-* [title](url)
+<!--* [title](url)-->
 
 ### Screenshots
 ![Screenshot of aframe scene](https://lh3.googleusercontent.com/AVO3ituPwX18sgJ_3mzBGhGNA71MAHcHmZvyv-OpAO8OPDkf2EoLyAEQ_tVSAOcBCaI=w2400)
